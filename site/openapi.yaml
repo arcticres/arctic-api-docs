@@ -4406,26 +4406,6 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/Error'
-    delete:
-      tags:
-      - Tasks
-      summary: Delete a task
-      description: Needs **User** for the business group.
-      responses:
-        '200':
-          description: 'The record ID and `"deleted": true`.'
-        '403':
-          description: Not signed in, or the permission level is too low.
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
-        '404':
-          description: No such record.
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/Error'
   /accountingtransaction:
     get:
       tags:
