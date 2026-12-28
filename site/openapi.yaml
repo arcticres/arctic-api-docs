@@ -5529,9 +5529,6 @@ components:
         isvendor:
           type: boolean
           readOnly: true
-        createdbyuserid:
-          type: integer
-          readOnly: true
         name:
           type: string
           readOnly: true
@@ -5739,9 +5736,6 @@ components:
           type: string
         highpriority:
           type: boolean
-        createdbyuserid:
-          type: integer
-          readOnly: true
         createdon:
           type: string
           readOnly: true
@@ -5808,9 +5802,6 @@ components:
           type: integer
         note:
           type: string
-        createdbyuserid:
-          type: integer
-          readOnly: true
         person:
           type: object
           readOnly: true
@@ -5891,9 +5882,6 @@ components:
           - string
           - 'null'
           description: A date.
-        createdbyuserid:
-          type: integer
-          readOnly: true
         items:
           type: array
           readOnly: true
@@ -5996,9 +5984,6 @@ components:
           - tax
           - untaxed-fee
           - commission
-        createdbyuserid:
-          type: integer
-          readOnly: true
         subitems:
           type: array
           readOnly: true
@@ -6061,9 +6046,6 @@ components:
           - 'null'
           readOnly: true
         batchid:
-          type: integer
-          readOnly: true
-        createdbyuserid:
           type: integer
           readOnly: true
         createdon:
@@ -6183,9 +6165,6 @@ components:
           - canceled
           - noshow
           - over
-        createdbyuserid:
-          type: integer
-          readOnly: true
         manageurl:
           type:
           - string
@@ -6268,9 +6247,6 @@ components:
           - reservation-leader
           - self
           - staff
-        createdbyuserid:
-          type: integer
-          readOnly: true
         manageurl:
           type:
           - string
@@ -6626,9 +6602,6 @@ components:
         cancellationpolicyid:
           type: integer
           readOnly: true
-        createdbyuserid:
-          type: integer
-          readOnly: true
         keywords:
           type: array
           readOnly: true
@@ -6772,9 +6745,6 @@ components:
           type: integer
           readOnly: true
         cancellationpolicyid:
-          type: integer
-          readOnly: true
-        createdbyuserid:
           type: integer
           readOnly: true
         keywords:
@@ -7121,10 +7091,6 @@ components:
           description: How the inquiry came in.
         notes:
           type: string
-        assignedagentid:
-          type: integer
-          readOnly: true
-          description: The staff user it is assigned to, as a user ID.
         assignedpersonid:
           type: integer
           description: The staff user it is assigned to, as a person ID. Must be a person who is a staff
@@ -7145,9 +7111,6 @@ components:
           - string
           - 'null'
           description: When it was followed up. Date and time in the installation's time zone.
-        createdbyuserid:
-          type: integer
-          readOnly: true
         createdon:
           type: string
           readOnly: true
@@ -7170,10 +7133,6 @@ components:
           readOnly: true
         notes:
           type: string
-        assignedagentid:
-          type: integer
-          readOnly: true
-          description: The staff user it is assigned to, as a user ID.
         assignedpersonid:
           type: integer
           description: The staff user it is assigned to, as a person ID. Must be a person who is a staff
@@ -7191,9 +7150,6 @@ components:
           - string
           - 'null'
           description: When it was completed. Date and time in the installation's time zone.
-        createdbyuserid:
-          type: integer
-          readOnly: true
         createdon:
           type: string
           readOnly: true
@@ -7214,13 +7170,6 @@ components:
           - integer
           - 'null'
           readOnly: true
-        agentid:
-          type:
-          - string
-          - integer
-          - 'null'
-          readOnly: true
-          description: Who did it.
         id:
           type: integer
           readOnly: true
@@ -7246,12 +7195,6 @@ components:
         dismissedon:
           type:
           - string
-          - 'null'
-          readOnly: true
-        dismissedbyagentid:
-          type:
-          - string
-          - integer
           - 'null'
           readOnly: true
     AccountingTransaction:
@@ -7405,9 +7348,6 @@ components:
           type: string
           readOnly: true
           description: Date and time in the installation's time zone.
-        createdbyuserid:
-          type: integer
-          readOnly: true
       description: A division of the outfitter's business. Most records belong to one, and permission
         levels can be set per business group.
     Country:
